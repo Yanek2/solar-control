@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-02 06:40 UTC",
+  "timestamp": "2026-12-02 06:46 UTC",
   "mode": "no_limit",
-  "price": 400.4,
+  "price": 401.15,
   "threshold": 15.0,
   "error": null,
   "last_applied_utc": "2026-12-02T06:31:58.541443+00:00"
