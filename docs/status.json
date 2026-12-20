@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-19 08:45 UTC",
+  "timestamp": "2026-12-20 18:23 UTC",
   "mode": "no_limit",
-  "price": 173.26,
+  "price": 216.93,
   "threshold": 15.0,
   "error": "Failed to apply mode 'no_limit'",
   "last_applied_utc": "2026-12-02T19:02:11.015777+00:00"
